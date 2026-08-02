@@ -1,0 +1,16 @@
+.everything {
+  text-align: center;
+}
+.sections {
+  flex-direction: row;
+  gap: 5rem;
+}
+.tableContents,
+.guest {
+  display: flex;
+  justify-content: space-between;
+}
+.tableContents h3,
+.guest p {
+  width: 33%;
+}
